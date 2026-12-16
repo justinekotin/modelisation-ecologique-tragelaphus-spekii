@@ -78,7 +78,9 @@ Les principaux résultats de l'étude ont mis en évidence :
 
 ## 8. Document scientifique
 
-Le mémoire complet sera disponible dans le dossier `memoire/` de ce repository.
+Mémoire de recherche complet :
+
+Consulter le mémoire – Distribution spatiale et modélisation de niche écologique du Guib d'eau (Tragelaphus spekii) au Bénin
 
 ## 9. Informations académiques
 
